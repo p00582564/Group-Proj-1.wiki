@@ -1,0 +1,4 @@
+Welcome to the Group-Proj-1 wiki!
+
+1/29/19: Cody has uploaded 2 files, the main method file, and a method body file. Showing the outline of what the program will do in terms of the project subject. 1/30 he will be uploading a functioning file to take user input and produce an answer in terms of 1) the area of the bod dimensions given by the user, and 2) the final draft he has come up with.
+**THIS UPLOAD IS ONLY THE SKELETON OF THE PROJECT NOT THE FINAL DRAFT**
